@@ -32,7 +32,7 @@ Simply check the box next to `Enable Multiple Instances` and then set your insta
 
 You must set it to 4 instances because you'll need the following:
 
-1. A Lobby Server (Acts as a nexus client created lobbies)
+1. A Lobby Server (Acts as a nexus for client created lobbies)
 2. A Relay Server (Acts as a middleman that sends game packets between clients)
 3. A Client Host (A client instance that hosts the lobby)
 4. A Client Peer (A client instance that joins that host's lobby)
