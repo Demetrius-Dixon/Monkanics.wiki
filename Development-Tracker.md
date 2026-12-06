@@ -2,16 +2,13 @@
 
 Update 2's goal is to get the new netcode working and set up long-term development structures.
 
-## Completed Features
+## Features
 
 - [x] Lobby Server
 - [x] Relay Server
-
-## Incomplete Features
-
 - [ ] Player Netcode
    - [ ] Sync movement
-   - [ ] Sync rotation
+   - [X] Sync rotation
    - [ ] Sync projectile spawning
    - [ ] Sync projectile movement
    - [ ] Sync death and respawn
