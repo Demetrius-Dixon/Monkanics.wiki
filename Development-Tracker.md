@@ -7,7 +7,8 @@ Update 2's goal is to get the new netcode working and set up long-term developme
 - [x] Lobby Server
 - [x] Relay Server
 - [ ] Player Netcode
-   - [ ] Sync movement
+   - [x] Sync movement
+   - [ ] Sync jumping
    - [X] Sync rotation
    - [ ] Sync projectile spawning
    - [ ] Sync projectile movement
